@@ -1,0 +1,1 @@
+Potioneer [nome provisório] é um jogo de _deckbuilding_, onde o jogador assume o papel de um pocioneiro itinerante que viaja de cidade em cidade produzindo e vendendo poções conforme as demandas da população local. 
