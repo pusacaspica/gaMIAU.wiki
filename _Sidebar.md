@@ -1,7 +1,7 @@
 [Home](https://github.com/pusacaspica/gaMIAU/wiki)
 
-#Apresentação
+**Apresentação**
 
-#Elementos
+**Elementos**
 
-#Fluxo de Jogo
+**Fluxo de Jogo**
